@@ -312,7 +312,7 @@ PRODUCT_PACKAGES += \
     libmibokeh_855 \
     libmpbase \
     libnotifyaudiohal \
-    libpn553_fw \
+    libpn557_fw \
     librawnrv2_shared \
     librelight_only \
     libremosaic_daemon \
